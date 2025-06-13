@@ -94,8 +94,7 @@
 90. Big Hero 6 -
 91. Batman Returns
 92. West Side Story  
-93. The Sound of Music  
-93. Sound of Music   
+93. The Sound of Music    
 94. Triplets of Belleville  
 95: The Adventures of Buckaroo Banzai Across the 8th Dimension  
 96: Oceans Eight  
@@ -150,5 +149,5 @@ School of Rock
 20. Ernest Saves Christmas
 21. Noelle 
 
-### 
+### Footnote
 Spinning the wheel and choosing the movie are both required, though not necessarily related activites
