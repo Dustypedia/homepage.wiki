@@ -1,2 +1,2 @@
-# Welcome to Dustypeida!
+# Welcome to Dustypedia!
 
