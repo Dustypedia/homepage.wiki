@@ -56,8 +56,8 @@
 53. Vampires vs. the Bronx
 54. Goosebumps
 55. Spaceballs -
-56. The Muppet Movie														
-57. Hitchhiker's Guide to the Galaxy -
+56. The Muppet Movie																		
+57. Hitchhiker's guide to the galaxy -
 58. Weird: The Al Yankovic Story
 58. Happy Gilmore
 59. Megamind -
@@ -66,18 +66,18 @@
 62. Hamilton -
 63. Bill & Ted's Excellent Adventure
 64. Clue
-65. Mitchels vs. Machines -
+65. Mitchels versus Machines -
 66. Rogue One -
 67. Wolfwalkers
 68. Galaxy Quest
-69. Hairspray (2007)  
-70. Three Amigos!  
-71. Willow  
-72. Star Trek IV: The Voyage Home  
-73. WarGames -   
-74. Crocodile Dundee  
-75. Dirty Dancing  
-76. The Naked Gun: From the Files of Police Squad!  
+69. Hairspray (2007)
+70. Three Amigos!
+71. Willow
+72. Star Trek IV: The Voyage Home
+73. WarGames -
+74. Crocodile Dundee
+75. Dirty Dancing
+76. The Naked Gun: From the Files of Police Squad!
 77. Strange Brew
 78. This is Spinal Tap
 79. The Gods Must Be Crazy
@@ -94,8 +94,7 @@
 90. Big Hero 6 -
 91. Batman Returns
 92. West Side Story
-93. Sound of Music  
-
+93. Sound of Music
 94. Triplets of Belleville
 95: The Adventures of Buckaroo Banzai Across the 8th Dimension
 96: Oceans Eight
