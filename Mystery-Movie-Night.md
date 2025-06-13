@@ -93,8 +93,8 @@ Rules: Spin the wheel (or other randomizer) and then pick a movie
 89. Tank Girl
 90. Big Hero 6 -
 91. Batman Returns
-92. West Side Story
-93. Sound of Music  
+92. West Side Story  
+93. Sound of Music   
 94. Triplets of Belleville  
 95: The Adventures of Buckaroo Banzai Across the 8th Dimension  
 96: Oceans Eight  
@@ -147,4 +147,7 @@ School of Rock
 18. Mean Girls
 19. It’s a Wonderful Life
 20. Ernest Saves Christmas
-21. Noelle
+21. Noelle 
+
+### 
+Spinning the wheel and choosing the movie are both required, though not necessarily related activites
