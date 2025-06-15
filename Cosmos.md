@@ -1,0 +1,1 @@
+2025 - started cosmos from starters found by the side of the road
