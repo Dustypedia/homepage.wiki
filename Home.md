@@ -2,7 +2,7 @@
 
 [Plants Around the House](https://github.com/Dustypedia/homepage/wiki/Plants)
 
-![A grey cat on a white apple laptop](https://github.com/Dustypedia/homepage/blob/main/catontheinternet.jpg)
+![A grey cat on a white apple laptop](https://github.com/Dustypedia/homepage/blob/main/catontheinternet.png)
 
 
 ## Other Projects
