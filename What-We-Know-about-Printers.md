@@ -1,5 +1,3 @@
-### What We Know about Printers
-
 ## Brother HL-2370
 
 Also known as the Wedding Printers: this was a gift from Nancy and Charlie from our Wedding Registry.  
