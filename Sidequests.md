@@ -1,9 +1,4 @@
-1. https://findaspring.org/spring/locations/north-america/usa/ward-spring-ward-co/
- From Boulder, head west on Canyon Boulevard (CO-119) toward Nederland — a scenic drive of about 17 miles through Boulder Canyon.
- In Nederland, turn right (north) onto CO-72 (the Peak to Peak Scenic Byway).
- Continue north on CO-72 for approximately 5 miles until you reach the small town of Ward.
- Once in Ward, look for Boston Street and Utica Street — the spring is located near the intersection of these roads, on the right side of the road.
- GPS coordinates: 40.070881, -105.506134.
+1. https://findaspring.org/spring/locations/north-america/usa/ward-spring-ward-co/From Boulder, head west on Canyon B oulevard (CO-119) toward Nederland — a scenic drive of about 17 miles through Boulder Canyon. In Nederland, turn right (north) onto CO-72 (the Peak to Peak Scenic Byway). Continue north on CO-72 for approximately 5 miles until you reach the small town of Ward. Once in Ward, look for Boston Street and Utica Street — the spring is located near the intersection of these roads, on the right side of the road. GPS coordinates: 40.070881, -105.506134.
 
 2. 40.191812,-105.512287
 https://findaspring.org/spring/locations/north-america/usa/crystal-springs-allenspark-colorado-80510/
