@@ -35,3 +35,7 @@ Crystal Spring, Allenspark
 17. Plant Something
 
 18. Buc-ee’s
+
+19. Find some food to bring to a Community Fridge
+
+20. Find some books to bring to a Little Free Library
