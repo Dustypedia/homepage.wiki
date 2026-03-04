@@ -39,3 +39,11 @@ Crystal Spring, Allenspark
 19. Find some food to bring to a Community Fridge
 
 20. Find some books to bring to a Little Free Library
+
+21. Masonville Mercantile - Loveland
+
+22. Tiny Town & Railroad - Morrison
+
+23. Coney Island Boardwalk - Bailey
+
+24. World's Wonder View Tower - Genoa
