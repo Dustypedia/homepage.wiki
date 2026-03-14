@@ -47,3 +47,5 @@ Crystal Spring, Allenspark
 23. Coney Island Boardwalk - Bailey
 
 24. World's Wonder View Tower - Genoa (check first - currently in disrepair)
+
+25. Art Vending Machine
