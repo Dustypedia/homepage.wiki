@@ -49,3 +49,5 @@ Crystal Spring, Allenspark
 24. World's Wonder View Tower - Genoa (check first - currently in disrepair)
 
 25. Art Vending Machine
+
+26. Visit Phillip K. Dick's grave in Fort Morgan
