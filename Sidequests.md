@@ -14,7 +14,7 @@ Crystal Spring, Allenspark
 
 7. Faces Bridge - Loveland
 
-8. Vampire Grave of Lafayette [Visited April 2026: grave is in the northwest corner of the cemetery, just off the one-way road coming from the Rec Center. Look for the cedar tree growing from the grave and bring a small offering for Teodor - https://www.lafayettehistory.com/the-lafayette-vampire/ ]
+8. Vampire Grave of Lafayette [Visited April 2026: grave is in the northwest corner of the cemetery, just off the one-way road coming from the Rec Center. Look for the juniper tree growing from the grave and bring a small offering for Teodor - [[(https://www.lafayettehistory.com/the-lafayette-vampire/)](https://www.lafayettehistory.com/the-lafayette-vampire/) ]
 
 9. Dearfield Ghost Town (Orchard, CO)
 
