@@ -9,7 +9,7 @@
 
 ## Around the House
 [Aloe Vera](https://github.com/Dustypedia/homepage/wiki/Aloe-Vera)  
-[Begonia Lucerna](https://github.com/Dustypedia/homepage/wiki/Begonia-Lucerna)
+[Begonia Lucerna](https://github.com/Dustypedia/homepage/wiki/Begonia-Lucerna)  
 [Catgrass](https://github.com/Dustypedia/homepage/wiki/Catgrass-(Oats))  
 [Money Tree](https://github.com/Dustypedia/homepage/wiki/Money-Tree)  
 [Painter's Pallette](https://github.com/Dustypedia/homepage/wiki/Painter's-Pallette)  
