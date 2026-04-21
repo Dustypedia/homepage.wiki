@@ -4,7 +4,7 @@
 [Clustered Bellflower](https://github.com/Dustypedia/homepage/wiki/Clustered-Bellflower)  
 [Cosmos](https://github.com/Dustypedia/homepage/wiki/Cosmos)  
 [Stella D'Oro Daylily](https://github.com/Dustypedia/homepage/wiki/Stella-D'Oro-Daylily)  
-[Hot Wings Tatarian Maple](https://github.com/Dustypedia/homepage/wiki/Tatarian-%22Hot-Wings%22-Maple)
+[Hot Wings Tatarian Maple](https://github.com/Dustypedia/homepage/wiki/Tatarian-%22Hot-Wings%22-Maple)  
 [Super Sweet 100 Tomatoes](https://github.com/Dustypedia/homepage/wiki/Super-Sweet-100-Tomatoes)
 
 ## Around the House
