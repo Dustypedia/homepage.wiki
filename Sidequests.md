@@ -20,7 +20,9 @@ Crystal Spring, Allenspark
 
 10. Spring Canyon Park Giant (Fort Collins)
 
-11. Father Goose Memorial (Fort Collins)
+11. Father Goose Memorial (Fort Collins)  
+3180 Rampart Rd Fort Collins, Colorado, 80521  
+
 
 12. Wind Phone - 107 5th Ave, Lyons, CO 80540, USA
 
