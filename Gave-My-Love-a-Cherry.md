@@ -2,10 +2,10 @@
 [Gave My Love a Cherry.mp3](https://github.com/user-attachments/files/27538086/Gave.My.Love.a.Cherry.mp3)
 
 
-I gave my love a cherry that had no stone 
-I gave my love a chicken that had no bone 
-I gave my love a story that has no end 
-I gave my love a baby with no cryin' 
+I gave my love a cherry that had no stone  
+I gave my love a chicken that had no bone  
+I gave my love a story that has no end  
+I gave my love a baby with no cryin'  
   
 How can there be a cherry that has no stone?  
 How can there be a chicken that has no bone?  
