@@ -68,4 +68,25 @@ Movie - Monsters University (2013, PG)
     Drone Show Start: after movie showing
 
 
+The Lyrics Summer Outdoor Movie Series
+
+    13 Going on 30- 5/29
+    Sinners- 6/19
+    The Predator- 6/26
+    Idiocracy- 7/4 and 7/5
+    500 Days of Summer 7/10
+    The Odyssey 7/17
+    K Pop Demon Hunter 7/24
+    The Goonies 7/31
+    Labyrinth 8/14
+    The Princess Bride 8/21
+    Pee Wee's Big Adventure 8/28
+    Twilight 9/11
+    The Thing 9/18
+    Hocus Pocus 10/2 and 10/3
+
+
+
+Read More: [The Lyric Theatre in NOCO Offers A Summer Outdoor Movie Option](https://k99.com/outdoor-movies-northern-colorado-lyric/?utm_source=tsmclip&utm_medium=referral) | https://k99.com/outdoor-movies-northern-colorado-lyric/?utm_source=tsmclip&utm_medium=referral
+
 
