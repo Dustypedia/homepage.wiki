@@ -56,7 +56,7 @@
 53. Vampires vs. the Bronx
 54. Goosebumps
 55. Spaceballs -
-56. The Muppet Movie																		
+56. The Muppet Movie  													
 57. Hitchhiker's guide to the galaxy -
 58. Weird: The Al Yankovic Story
 58. Happy Gilmore
