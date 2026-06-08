@@ -41,7 +41,7 @@
 38. Alita: Battle Angel 
 39. The Kid Who Would Be King
 40. Kubo and the Two Strings
-41 1/2. Addams Family Values (1993)
+41. Addams Family Values (1993)
 42. No One Will Save You
 43. Napoleon Dynamite
 44. Men in Black
