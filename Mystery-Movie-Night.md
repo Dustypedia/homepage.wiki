@@ -21,6 +21,7 @@
 17. Lego Movie -
 18. Yes Day
 19. Happy Gilmore
+20. Sorcerer (1977)
 21. Encanto - 
 22. Coco -
 23. High School Musical
