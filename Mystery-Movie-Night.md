@@ -111,6 +111,7 @@
 107: Attack the Block
 108: Raising Arizona
 109: Out of Sight
+110: Persepolis
 
 ### Previous Mystery Movie Nights:  
 Dungeons & Dragons: Honor Among Thieves  
@@ -124,6 +125,8 @@ Hugo
 Legally Blonde  
 Boss Baby 2  
 School of Rock  
+Citizen Kane  
+Dr. Strangelove: or How I Learned to Stop Worrying and Love the Bomb
 
 ## Mystery Movie Night Holiday Edition
 
