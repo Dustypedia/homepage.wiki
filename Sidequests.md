@@ -52,4 +52,6 @@ Crystal Spring, Allenspark
 
 25. Art Vending Machine
 
-26. Visit Phillip K. Dick's grave in Fort Morgan
+26. Visit Phillip K. Dick's grave in Fort Morgan  
+
+27. Curse in a [gazebo](https://en.wikipedia.org/wiki/Eric_and_the_Dread_Gazebo)
