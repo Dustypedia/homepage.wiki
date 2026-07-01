@@ -24,7 +24,7 @@ Crystal Spring, Allenspark
 3180 Rampart Rd Fort Collins, Colorado, 80521  
 
 
-12. Wind Phone - 107 5th Ave, Lyons, CO 80540, USA
+12. Wind Phone - 107 5th Ave, Lyons, CO 80540, USA [Visited June 2026: part of the Lyons Labyrinth, which is simply magical. We went when the fires on the Utah border were turning the sun red, so it was the Golden Hour the whole time we were there.]
 
 13. Give a stranger five bucks
 
