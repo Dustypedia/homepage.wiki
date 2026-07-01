@@ -55,3 +55,8 @@ Crystal Spring, Allenspark
 26. Visit Phillip K. Dick's grave in Fort Morgan  
 
 27. Curse in a [gazebo](https://en.wikipedia.org/wiki/Eric_and_the_Dread_Gazebo)
+
+28. [Lyons Memorial Labyrinth](https://labyrinthlocator.org/labyrinth/lyons-memorial-labyrinth/) (https://scottmiller478245.substack.com/p/the-lyons-labyrinth)
+
+29. [Berthoud Town Park](https://www.berthoud.org/1458/Berthoud-Town-Park)
+
