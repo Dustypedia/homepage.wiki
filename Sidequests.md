@@ -60,3 +60,6 @@ Crystal Spring, Allenspark
 
 29. [Berthoud Town Park](https://www.berthoud.org/1458/Berthoud-Town-Park)
 
+30. Lyons Botanic Garden
+
+31. Denver Botanic Garden - check with Longmont Library for passes.
