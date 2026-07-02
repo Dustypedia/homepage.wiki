@@ -63,3 +63,7 @@ Crystal Spring, Allenspark
 30. Lyons Botanic Garden
 
 31. Denver Botanic Garden - check with Longmont Library for passes.
+
+32. Lair o' the Bear park - (hour drive) https://www.jeffco.us/1254/Lair-o-the-Bear-Park/
+
+33. Fairground Park Loveland - Fishing, Sunday Farmer's Market - https://www.lovgov.org/services/parks-recreation/parks-facilities/parks-reservation-spaces/fairgrounds-park
