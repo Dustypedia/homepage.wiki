@@ -4463,3 +4463,12 @@ My last hide and seek spot was too OP.
 Oct 10, 2022  
 Daddy, don’t say “vibe to that” or else my generation will have to make up something else.  
 [ ](ID1579689191155593217)  
+
+Not on Twitter (date undetermined)  
+Quesadilla is quesadilla.  
+  
+It's never too late for Ravioli.  
+
+Were you envisioning Ninja Warrior in your head?  
+  
+You mess with the honk, you get the bonk.  
