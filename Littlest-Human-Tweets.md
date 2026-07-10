@@ -1,6 +1,6 @@
 Dec 8, 2013  
 too hot!  
-$${\color{white}$${\color{white}ID409746664677580800}$$
+$${\color{white}ID409746664677580800}$$
     
 Dec 10, 2013  
 I Willow!  
