@@ -56,11 +56,11 @@ Crystal Spring, Allenspark
 
 27. Curse in a [gazebo](https://en.wikipedia.org/wiki/Eric_and_the_Dread_Gazebo)
 
-28. [Lyons Memorial Labyrinth](https://labyrinthlocator.org/labyrinth/lyons-memorial-labyrinth/) (https://scottmiller478245.substack.com/p/the-lyons-labyrinth)
+28. [Lyons Memorial Labyrinth](https://labyrinthlocator.org/labyrinth/lyons-memorial-labyrinth/) (https://scottmiller478245.substack.com/p/the-lyons-labyrinth) [Visited June 2026 - a magical place right on the river. Shrines and remembrances for lost loved ones.]
 
-29. [Berthoud Town Park](https://www.berthoud.org/1458/Berthoud-Town-Park)
+29. [Berthoud Town Park](https://www.berthoud.org/1458/Berthoud-Town-Park) [Visited June 2026 - a great park with an epic splashpad and a fun, violent slide]
 
-30. Lyons Botanic Garden
+30. Lyons Botanic Garden [Visited June 2026 - native plants grouped by ecosystem - quite fascinating!]
 
 31. Denver Botanic Garden - check with Longmont Library for passes.
 
