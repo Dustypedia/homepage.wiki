@@ -14,5 +14,5 @@ HK-47 - SW:KoTR
 Tom Servo and Crow T. Robot - MST3K  
 V.I.N.CENT and B.O.B. - The Black Hole  
 K-2SO - Rogue One  
-Marvin - Hitchhikers Guide
-The Wild Robot  
+Marvin - Hitchhikers Guide  
+The Wild Robot    
