@@ -4,7 +4,6 @@ BMO - Adventure Time
 Zane - Lego Ninjago  
 Data - ST:TNG  
 The Doctor - ST:Voyager  
-KITT - Knight Rider  
 Legion and EDI - Mass Effect   
 CheshireCat - Catfishing on CatNet (Naomi Kritzer)  
 R2-D2 and C-3PO - Star Wars  
@@ -19,3 +18,4 @@ Marvin - Hitchhikers Guide
 HK-47 - SW:KoTR  
 Bender Bending Rodriguez - Futurama  
 GIR - Invader Zim  
+KITT - Knight Rider  
