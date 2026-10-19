@@ -5,7 +5,7 @@ Zane - Lego Ninjago
 Data - ST:TNG  
 The Doctor - ST:Voyager  
 KITT - Knight Rider  
-Legion - Mass Effect   
+Legion and EDI - Mass Effect   
 CheshireCat - Catfishing on CatNet (Naomi Kritzer)  
 R2-D2 and C-3PO - Star Wars  
 Tom Servo and Crow T. Robot - MST3K  
