@@ -68,4 +68,7 @@ Crystal Spring, Allenspark
 
 33. Fairground Park Loveland - Fishing, Sunday Farmer's Market - https://www.lovgov.org/services/parks-recreation/parks-facilities/parks-reservation-spaces/fairgrounds-park  
 
-34. https://en.wikipedia.org/wiki/United_Church_of_Christ_of_Highlandlake - as seen in Die Hard 2
+34. https://en.wikipedia.org/wiki/United_Church_of_Christ_of_Highlandlake - as seen in Die Hard 2  
+
+35. Giant Soup Can - South Remington Street Fort Collins  
+
