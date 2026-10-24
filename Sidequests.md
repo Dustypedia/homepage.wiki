@@ -70,7 +70,7 @@ Crystal Spring, Allenspark
 
 34. https://en.wikipedia.org/wiki/United_Church_of_Christ_of_Highlandlake - as seen in Die Hard 2  
 
-35. Giant Soup Can - South Remington Street Fort Collins  
+35. [Giant Soup Can](https://www.atlasobscura.com/places/giant-campbells-tomato-soup-can-andy-warhol) - South Remington Street Fort Collins  
 
 36. The Tank - Rangely, CO https://tanksounds.org/
 
