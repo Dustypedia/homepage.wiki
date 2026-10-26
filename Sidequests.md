@@ -68,11 +68,11 @@ Crystal Spring, Allenspark
 
 33. Fairground Park Loveland - Fishing, Sunday Farmer's Market - https://www.lovgov.org/services/parks-recreation/parks-facilities/parks-reservation-spaces/fairgrounds-park  
 
-34. https://en.wikipedia.org/wiki/United_Church_of_Christ_of_Highlandlake - as seen in Die Hard 2  
+34. https://en.wikipedia.org/wiki/United_Church_of_Christ_of_Highlandlake - as seen in Die Hard 2  [October 2026 - stumbled across this one between Hergenreder Pumpkin Farm and the park in Berthoud. Neither River nor August have seen Die Hard 2.]  
 
 35. [Giant Soup Can](https://www.atlasobscura.com/places/giant-campbells-tomato-soup-can-andy-warhol) - South Remington Street Fort Collins  
 
 36. The Tank - Rangely, CO https://tanksounds.org/
   
 Resources:  
-(https://edjefferson.com/localwiki/)
+Wikipedia articles within a half-hour walk - (https://edjefferson.com/localwiki/)
