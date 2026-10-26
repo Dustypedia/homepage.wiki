@@ -73,4 +73,6 @@ Crystal Spring, Allenspark
 35. [Giant Soup Can](https://www.atlasobscura.com/places/giant-campbells-tomato-soup-can-andy-warhol) - South Remington Street Fort Collins  
 
 36. The Tank - Rangely, CO https://tanksounds.org/
-
+  
+Resources:  
+(https://edjefferson.com/localwiki/)
