@@ -74,5 +74,7 @@ Crystal Spring, Allenspark
 
 36. The Tank - Rangely, CO https://tanksounds.org/
   
+37. Hammond’s Candies Factory Tour  
+  
 Resources:  
 Wikipedia articles within a half-hour walk - (https://edjefferson.com/localwiki/)
