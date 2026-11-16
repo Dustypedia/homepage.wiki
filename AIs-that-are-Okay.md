@@ -11,6 +11,7 @@ Tom Servo and Crow T. Robot - MST3K
 V.I.N.CENT and B.O.B. - The Black Hole  
 K-2SO - Rogue One  
 The Wild Robot    
+Murderbot and ART  
   
 Okay to hang out with but not babysit:  
 GLaDOS - Portal  
