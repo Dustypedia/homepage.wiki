@@ -6,7 +6,7 @@ Waffle House - https://locations.wafflehouse.com/longmont-co-1072/ Never closes 
 
 Cheba Hut - https://www.chebahut.com/locations/longmontco Midnight or 2am Fri and Sat (closed Thursday)
 
-King Soopers - closes at 11pm  
+King Soopers and Wal-Mart - closes at 11pm  
 
 There's a 7-11 right there Open 24 Hours  
 
