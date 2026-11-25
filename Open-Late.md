@@ -8,6 +8,8 @@ Cheba Hut - https://www.chebahut.com/locations/longmontco Midnight or 2am Fri an
 
 King Soopers and Wal-Mart - closes at 11pm  
 
-There's a 7-11 right there Open 24 Hours  
+There's a 7-11 right there - Open 24 Hours  
 
 [Pharaohs American Grill & Billiards](https://www.yelp.com/biz/pharaohs-american-grill-and-billiards-longmont?osq=Restaurants+Open+Late) - Open Until 1am  
+
+McDonald's on North Main - Open 24 Hours  
