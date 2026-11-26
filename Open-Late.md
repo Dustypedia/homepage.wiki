@@ -13,3 +13,5 @@ There's a 7-11 right there - Open 24 Hours
 [Pharaohs American Grill & Billiards](https://www.yelp.com/biz/pharaohs-american-grill-and-billiards-longmont?osq=Restaurants+Open+Late) - Open Until 1am  
 
 McDonald's on North Main - Open 24 Hours  
+
+The Garden Grille (Hilton Garden Inn) 5 pm – 10 pm 7 days  
