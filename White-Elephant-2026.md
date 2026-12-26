@@ -17,4 +17,3 @@ The "Everybody pass left or right" is good harmless nonsense and fun: especially
 The advantage over a traditional gift stealing game is that every family member has some control over what they get - if someone gets a gift they love they step away and can take it home.  
 
 Trading of gifts after the game is allowed and encouraged, as in 2026 when River traded Chocolate Sauce and Butter Cookies to Nanna for a crystal bowl.   
- 
